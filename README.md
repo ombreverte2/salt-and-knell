@@ -7,3 +7,5 @@ Get the latest `.vpk` from the [Releases](../../releases/latest) page. It requir
 **About the name.** The game was first released as *Le Glas des Oubliés*, then as *Salt and Knell*. It was renamed to avoid any confusion with *Salt and Sanctuary*. It is an independent game, not affiliated with or endorsed by Ska Studios.
 
 **Credits.** AI assisted. Final boss music by Yurlyn.
+
+Forum Brewology : ombre
